@@ -1,8 +1,8 @@
 # Storing personal details in separate variables
 
-name = "Aman"
-age = 20
-roll_number = 760000101003
+name = "Ayush"
+age = 21
+roll_number = 760000101006
 branch = "Computer Science"
 university = "Veer Madho Singh Bhandari Utarrakhand Technical University, Dehradun"
 city = "Dehradun"

@@ -3,7 +3,7 @@
 my_string = "Python Programming"
 my_list = [10, 20, 30, 40]
 my_tuple = ("Apple", "Mango", "Banana")
-my_dict = {"Name": "Aman", "Age": 20}
+my_dict = {"Name": "Ayush", "Age": 20}
 
 # Displaying values and their data types
 

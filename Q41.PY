@@ -1,7 +1,7 @@
 # Creating variables using different naming conventions
 
-name = "Aman"               # Simple naming
-roll_number = 101           # Snake case
+name = "Ayush"               # Simple naming
+roll_number = 103           # Snake case
 studentName = "Amit"        # Camel case
 StudentName = "Priya"       # Pascal case
 _marks = 85                 # Leading underscore

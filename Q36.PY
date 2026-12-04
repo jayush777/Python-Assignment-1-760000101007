@@ -1,8 +1,8 @@
 # Creating a dictionary of student details
 
 student = {
-    "Roll Number": 760000101003,
-    "Name": "Aman",
+    "Roll Number": 760000101007,
+    "Name": "Ayush",
     "Marks": 85
 }
 

@@ -1,7 +1,7 @@
 # Creating variables
 
-name = "Aman"
-age = 20
+name = "Ayush"
+age = 21
 branch = "Computer Science"
 marks = 85.5
 
